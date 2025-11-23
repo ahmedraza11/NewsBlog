@@ -1,0 +1,120 @@
+{
+  "common": {
+    "siteName": "نیوز بلاگ",
+    "home": "ہوم",
+    "search": "تلاش",
+    "searchPlaceholder": "تلاش کریں...",
+    "language": "زبان",
+    "darkMode": "ڈارک موڈ",
+    "lightMode": "لائٹ موڈ",
+    "readMore": "مزید پڑھیں",
+    "readingTime": "{minutes} منٹ کی پڑھائی",
+    "views": "{count} دیکھے گئے",
+    "comments": "{count} تبصرے",
+    "share": "شیئر کریں",
+    "loading": "لوڈ ہو رہا ہے...",
+    "error": "خرابی",
+    "success": "کامیاب",
+    "cancel": "منسوخ",
+    "save": "محفوظ کریں",
+    "delete": "حذف کریں",
+    "edit": "ترمیم کریں",
+    "submit": "جمع کرائیں",
+    "back": "واپس",
+    "next": "اگلا",
+    "previous": "پچھلا",
+    "all": "سب",
+    "none": "کوئی نہیں",
+    "yes": "ہاں",
+    "no": "نہیں"
+  },
+  "navigation": {
+    "politics": "سیاست",
+    "sports": "کھیل",
+    "entertainment": "تفریح",
+    "technology": "ٹیکنالوجی",
+    "health": "صحت",
+    "education": "تعلیم",
+    "economy": "معیشت",
+    "culture": "ثقافت",
+    "opinion": "رائے",
+    "world": "دنیا"
+  },
+  "home": {
+    "breakingNews": "تازہ ترین خبریں",
+    "featuredStories": "نمایاں کہانیاں",
+    "latestNews": "تازہ ترین",
+    "topStories": "اہم خبریں",
+    "trending": "ٹرینڈنگ",
+    "popular": "مقبول",
+    "mostRead": "سب سے زیادہ پڑھی جانے والی",
+    "editorsPick": "ایڈیٹر کی پسند",
+    "viewAll": "سب دیکھیں"
+  },
+  "post": {
+    "publishedOn": "شائع ہوا",
+    "updatedOn": "اپڈیٹ ہوا",
+    "by": "از",
+    "in": "میں",
+    "relatedPosts": "متعلقہ مضامین",
+    "sharePost": "مضمون شیئر کریں",
+    "tableOfContents": "فہرست مضامین",
+    "authorBio": "مصنف کا تعارف"
+  },
+  "comments": {
+    "title": "تبصرے",
+    "leaveComment": "تبصرہ کریں",
+    "name": "نام",
+    "email": "ای میل",
+    "website": "ویب سائٹ",
+    "comment": "تبصرہ",
+    "submitComment": "تبصرہ جمع کرائیں",
+    "replyTo": "جواب دیں",
+    "noComments": "کوئی تبصرہ نہیں",
+    "pendingApproval": "آپ کا تبصرہ منظوری کے لیے زیر التوا ہے"
+  },
+  "newsletter": {
+    "title": "نیوز لیٹر",
+    "description": "تازہ ترین خبریں اپنے ای میل میں حاصل کریں",
+    "emailPlaceholder": "اپنا ای میل درج کریں",
+    "subscribe": "سبسکرائب کریں",
+    "subscribed": "سبسکرائب ہو گیا!",
+    "privacy": "آپ کا ای میل محفوظ ہے"
+  },
+  "search": {
+    "title": "تلاش",
+    "results": "نتائج",
+    "noResults": "کوئی نتیجہ نہیں ملا",
+    "searchFor": "تلاش کریں",
+    "filters": "فلٹرز",
+    "sortBy": "ترتیب",
+    "date": "تاریخ",
+    "relevance": "متعلقہ"
+  },
+  "footer": {
+    "about": "ہمارے بارے میں",
+    "aboutText": "ایک جامع خبری پلیٹ فارم جو اردو زبان میں معیاری صحافت فراہم کرتا ہے۔",
+    "quickLinks": "فوری لنکس",
+    "contact": "رابطہ",
+    "privacyPolicy": "پرائیویسی پالیسی",
+    "termsOfService": "سروس کی شرائط",
+    "copyright": "جملہ حقوق محفوظ ہیں",
+    "followUs": "ہمیں فالو کریں"
+  },
+  "errors": {
+    "notFound": "صفحہ نہیں ملا",
+    "notFoundDescription": "معذرت، آپ جس صفحے کی تلاش میں ہیں وہ موجود نہیں ہے۔",
+    "serverError": "سرور کی خرابی",
+    "serverErrorDescription": "معذرت، کچھ غلط ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔",
+    "goHome": "ہوم پر جائیں"
+  },
+  "categories": {
+    "all": "تمام زمرے",
+    "posts": "{count} مضامین"
+  },
+  "author": {
+    "posts": "مضامین",
+    "bio": "تعارف",
+    "followOnTwitter": "ٹویٹر پر فالو کریں"
+  }
+}

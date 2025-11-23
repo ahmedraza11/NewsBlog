@@ -1,0 +1,120 @@
+{
+  "common": {
+    "siteName": "NewsBlog",
+    "home": "Home",
+    "search": "Search",
+    "searchPlaceholder": "Search...",
+    "language": "Language",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "readMore": "Read More",
+    "readingTime": "{minutes} min read",
+    "views": "{count} views",
+    "comments": "{count} comments",
+    "share": "Share",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "navigation": {
+    "politics": "Politics",
+    "sports": "Sports",
+    "entertainment": "Entertainment",
+    "technology": "Technology",
+    "health": "Health",
+    "education": "Education",
+    "economy": "Economy",
+    "culture": "Culture",
+    "opinion": "Opinion",
+    "world": "World"
+  },
+  "home": {
+    "breakingNews": "Breaking News",
+    "featuredStories": "Featured Stories",
+    "latestNews": "Latest News",
+    "topStories": "Top Stories",
+    "trending": "Trending",
+    "popular": "Popular",
+    "mostRead": "Most Read",
+    "editorsPick": "Editor's Pick",
+    "viewAll": "View All"
+  },
+  "post": {
+    "publishedOn": "Published on",
+    "updatedOn": "Updated on",
+    "by": "by",
+    "in": "in",
+    "relatedPosts": "Related Posts",
+    "sharePost": "Share this post",
+    "tableOfContents": "Table of Contents",
+    "authorBio": "About the Author"
+  },
+  "comments": {
+    "title": "Comments",
+    "leaveComment": "Leave a Comment",
+    "name": "Name",
+    "email": "Email",
+    "website": "Website",
+    "comment": "Comment",
+    "submitComment": "Submit Comment",
+    "replyTo": "Reply to",
+    "noComments": "No comments yet",
+    "pendingApproval": "Your comment is pending approval"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "description": "Get the latest news delivered to your inbox",
+    "emailPlaceholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "subscribed": "Subscribed!",
+    "privacy": "Your email is safe with us"
+  },
+  "search": {
+    "title": "Search",
+    "results": "Results",
+    "noResults": "No results found",
+    "searchFor": "Search for",
+    "filters": "Filters",
+    "sortBy": "Sort by",
+    "date": "Date",
+    "relevance": "Relevance"
+  },
+  "footer": {
+    "about": "About Us",
+    "aboutText": "A comprehensive news platform providing quality journalism.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "copyright": "All rights reserved",
+    "followUs": "Follow Us"
+  },
+  "errors": {
+    "notFound": "Page Not Found",
+    "notFoundDescription": "Sorry, the page you are looking for does not exist.",
+    "serverError": "Server Error",
+    "serverErrorDescription": "Sorry, something went wrong. Please try again.",
+    "goHome": "Go Home"
+  },
+  "categories": {
+    "all": "All Categories",
+    "posts": "{count} posts"
+  },
+  "author": {
+    "posts": "Posts",
+    "bio": "Bio",
+    "followOnTwitter": "Follow on Twitter"
+  }
+}

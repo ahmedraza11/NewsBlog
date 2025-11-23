@@ -1,0 +1,120 @@
+{
+  "common": {
+    "siteName": "مدونة الأخبار",
+    "home": "الرئيسية",
+    "search": "بحث",
+    "searchPlaceholder": "ابحث...",
+    "language": "اللغة",
+    "darkMode": "الوضع الداكن",
+    "lightMode": "الوضع الفاتح",
+    "readMore": "اقرأ المزيد",
+    "readingTime": "{minutes} دقيقة للقراءة",
+    "views": "{count} مشاهدة",
+    "comments": "{count} تعليقات",
+    "share": "مشاركة",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجاح",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "submit": "إرسال",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "all": "الكل",
+    "none": "لا شيء",
+    "yes": "نعم",
+    "no": "لا"
+  },
+  "navigation": {
+    "politics": "السياسة",
+    "sports": "الرياضة",
+    "entertainment": "الترفيه",
+    "technology": "التكنولوجيا",
+    "health": "الصحة",
+    "education": "التعليم",
+    "economy": "الاقتصاد",
+    "culture": "الثقافة",
+    "opinion": "رأي",
+    "world": "العالم"
+  },
+  "home": {
+    "breakingNews": "أخبار عاجلة",
+    "featuredStories": "قصص مميزة",
+    "latestNews": "آخر الأخبار",
+    "topStories": "أهم الأخبار",
+    "trending": "الأكثر تداولاً",
+    "popular": "الأكثر شعبية",
+    "mostRead": "الأكثر قراءة",
+    "editorsPick": "اختيار المحرر",
+    "viewAll": "عرض الكل"
+  },
+  "post": {
+    "publishedOn": "نُشر في",
+    "updatedOn": "تم التحديث في",
+    "by": "بواسطة",
+    "in": "في",
+    "relatedPosts": "مقالات ذات صلة",
+    "sharePost": "شارك المقال",
+    "tableOfContents": "جدول المحتويات",
+    "authorBio": "نبذة عن الكاتب"
+  },
+  "comments": {
+    "title": "التعليقات",
+    "leaveComment": "اترك تعليقاً",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "website": "الموقع الإلكتروني",
+    "comment": "التعليق",
+    "submitComment": "إرسال التعليق",
+    "replyTo": "رد على",
+    "noComments": "لا توجد تعليقات",
+    "pendingApproval": "تعليقك قيد المراجعة"
+  },
+  "newsletter": {
+    "title": "النشرة الإخبارية",
+    "description": "احصل على آخر الأخبار في بريدك الإلكتروني",
+    "emailPlaceholder": "أدخل بريدك الإلكتروني",
+    "subscribe": "اشترك",
+    "subscribed": "تم الاشتراك!",
+    "privacy": "بريدك الإلكتروني محمي"
+  },
+  "search": {
+    "title": "بحث",
+    "results": "النتائج",
+    "noResults": "لم يتم العثور على نتائج",
+    "searchFor": "ابحث عن",
+    "filters": "الفلاتر",
+    "sortBy": "ترتيب حسب",
+    "date": "التاريخ",
+    "relevance": "الصلة"
+  },
+  "footer": {
+    "about": "من نحن",
+    "aboutText": "منصة إخبارية شاملة تقدم صحافة عالية الجودة باللغة العربية.",
+    "quickLinks": "روابط سريعة",
+    "contact": "اتصل بنا",
+    "privacyPolicy": "سياسة الخصوصية",
+    "termsOfService": "شروط الخدمة",
+    "copyright": "جميع الحقوق محفوظة",
+    "followUs": "تابعنا"
+  },
+  "errors": {
+    "notFound": "الصفحة غير موجودة",
+    "notFoundDescription": "عذراً، الصفحة التي تبحث عنها غير موجودة.",
+    "serverError": "خطأ في الخادم",
+    "serverErrorDescription": "عذراً، حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+    "goHome": "الذهاب للرئيسية"
+  },
+  "categories": {
+    "all": "جميع الفئات",
+    "posts": "{count} مقالات"
+  },
+  "author": {
+    "posts": "المقالات",
+    "bio": "نبذة",
+    "followOnTwitter": "تابع على تويتر"
+  }
+}
